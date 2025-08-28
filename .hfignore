@@ -1,0 +1,6 @@
+.env
+*.pptx
+*.potx
+__pycache__/
+*.pyc
+.DS_Store

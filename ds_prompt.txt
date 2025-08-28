@@ -1,0 +1,30 @@
+Project structre :
+
+ppt-generator-app-ds/
+├── app.py
+├── requirements.txt
+├── Dockerfile
+├── .dockerignore
+├── .hfignore
+├── README.md
+├── LICENSE
+├── __init__.py
+├── utils/
+│   ├── __init__.py
+│   ├── pptx_processor.py
+│   ├── text_processor.py
+│   └── llm_handler.py
+├── templates/
+│   ├── __init__.py
+│   └── default_template.pptx
+└── healthcheck.sh (if using custom healthcheck)
+
+To run application in local : 
+streamlit run app.py
+
+
+docker build -t ppt-generator .
+
+docker run -p 8501:8501 ppt-generator
+
+
